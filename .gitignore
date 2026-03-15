@@ -1,0 +1,5 @@
+node_modules/
+openflights.db
+*.dat
+.env
+.DS_Store
